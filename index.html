@@ -143,6 +143,27 @@
       <a href="https://github.com/HyperVoid01">github.com/HyperVoid01</a>
     </div>
   </div>
+
+  <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+    <input type="hidden" name="access_key" value="391f236e-dfce-4450-95fc-5e90c89dccd5">
+    <input type="hidden" name="subject" value="New message from the Sierra website">
+    <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1">
+
+    <input type="text" name="name" placeholder="Your name" aria-label="Your name" required>
+    <input type="email" name="email" placeholder="Your email" aria-label="Your email" required>
+    <textarea name="message" rows="5" placeholder="Your message" aria-label="Your message" required></textarea>
+
+    <button type="submit">Send message</button>
+  </form>
+
+  <style>
+    .contact-form { display:flex; flex-direction:column; gap:0.75rem; max-width:600px; margin:2rem auto 0; }
+    .contact-form input, .contact-form textarea, .contact-form button {
+      font:inherit; color:inherit; background:transparent;
+      border:1px solid currentColor; border-radius:8px; padding:0.75rem;
+    }
+    .contact-form button { cursor:pointer; font-weight:bold; }
+  </style>
 </section>
 </main>
 
